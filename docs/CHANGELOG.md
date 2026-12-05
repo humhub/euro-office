@@ -5,6 +5,7 @@ Changelog
 ------------------
 - Enh: Option to disable SSL certificate verification for requests to the document server
 - Fix: Never reveal the configured JWT secret on the configuration page
+- Fix: Load and save documents while the maintenance mode is enabled
 
 1.0.2 (November 9, 2026)
 ------------------------

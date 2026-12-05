@@ -8,6 +8,7 @@
 
 namespace humhub\modules\euro_office;
 
+use humhub\components\gates\GateInitEvent;
 use humhub\modules\euro_office\permissions\CanUseEuroOffice;
 use humhub\modules\file\handler\FileHandlerCollection;
 use Yii;
@@ -15,6 +16,16 @@ use yii\base\Event;
 
 class Events
 {
+    /**
+     * The document server fetches and saves files through the callback controller, without a session:
+     * no gate (e.g. maintenance mode) may intercept it, or open documents can no longer be loaded or saved.
+     * Each request is still authorized by the file access token and the JWT signed with the shared secret.
+     */
+    public static function onGateInit(GateInitEvent $event): void
+    {
+        $event->manager->registerInfrastructureRoute('euro-office/callback');
+    }
+
     public static function onFileHandlerCollection(Event $event): void
     {
         /** @var FileHandlerCollection $collection */
