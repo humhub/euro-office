@@ -35,6 +35,6 @@ class Assets extends AssetBundle
      * @inheritdoc
      */
     public $publishOptions = [
-        'only' => ['css/*', 'js/*'],
+        'only' => ['css/*', 'js/*', 'module_image.png'],
     ];
 }
