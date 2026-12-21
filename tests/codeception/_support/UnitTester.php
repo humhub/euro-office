@@ -8,8 +8,7 @@
 
 namespace euro_office;
 
-use tests\codeception\_support\HumHubDbTestCase;
-
-class UnitTester extends HumHubDbTestCase
+class UnitTester extends \UnitTester
 {
+    use _generated\UnitTesterActions;
 }

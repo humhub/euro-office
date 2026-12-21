@@ -4,6 +4,7 @@ Changelog
 1.1.0 (Unreleased)
 ------------------
 - Enh: Update for HumHub 1.20 (core `Icon`, no more workaround for the page reload on CSP violations)
+- Fix: Restore the standard Codeception unit test actor for PHPUnit 11 compatibility
 
 1.0.3 (Unreleased)
 ------------------
