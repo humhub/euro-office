@@ -4,6 +4,7 @@ Changelog
 1.0.4 (Unreleased)
 ------------------
 - Enh: Automated code refactoring for HumHub 1.19 using Rector
+- Fix: Restore the standard Codeception unit test actor for PHPUnit 11 compatibility
 
 1.0.3 (December 17, 2026)
 -------------------------
