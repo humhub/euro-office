@@ -1,6 +1,10 @@
 Changelog
 =========
 
+1.0.4 (Unreleased)
+------------------
+- Enh: Automated code refactoring for HumHub 1.19 using Rector
+
 1.0.3 (December 17, 2026)
 -------------------------
 - Enh: Option to disable SSL certificate verification for requests to the document server
