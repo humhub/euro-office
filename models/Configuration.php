@@ -265,7 +265,7 @@ class Configuration extends Model
         $this->verifyPeerOff = (bool)$this->verifyPeerOff;
 
         foreach (['serverUrl', 'internalServerUrl', 'humhubUrl', 'jwtSecret', 'jwtHeader', 'verifyPeerOff'] as $attribute) {
-            $this->settingsManager->set($attribute, $this->$attribute);
+            $this->settingsManager->set($attribute, $this->{$attribute});
         }
 
         $this->storedJwtSecret = $this->jwtSecret;
